@@ -1,6 +1,6 @@
 # Classe Produto
 
-Falando um pouco sobre o arquivo da classe dos produtos, primeiro eu crio os atributos da classe
+## Falando um pouco sobre o arquivo da classe dos produtos, primeiro eu crio os atributos da classe
 <img width="240" height="153" alt="image" src="https://github.com/user-attachments/assets/ba2dac35-5f3c-42df-b136-c7a6090b6766" />
 
 Depois eu crio um construtor que tem o required em todos os atributos, o que obriga um produto a ter todos os atributos da classe
