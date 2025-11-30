@@ -22,7 +22,7 @@
 ## Depois eu uso o metódo criado por mim chamado exibirprod que mostra os produtos dependendo do paramêtro que eu passar
 <img width="252" height="36" alt="image" src="https://github.com/user-attachments/assets/a02317ab-6040-4799-a95a-1dcb16ebffa0" />
 
-## Aqui esta o metódo exibirprod, e dentro do método eu uso um Widget criado por mim chamado ProdutoCard que monta os cards dos produtos da aplicação
+## Aqui esta o método exibirprod que seleciona e mostra todos os produtos dependendo do parâmetro que vc passar pra ele, e dentro do método eu uso um Widget criado por mim chamado ProdutoCard que monta os cards dos produtos da aplicação
 
 ### exibirprod:
 <img width="485" height="473" alt="image" src="https://github.com/user-attachments/assets/a169b398-0e0d-439e-bc67-20782d575798" />
