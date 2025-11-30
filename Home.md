@@ -1,4 +1,8 @@
-# Bem vindo(a) a wiki do e-commerce mobile Virtus!
+# Bem vindo(a) a wiki do aplicativo mobile do e-commerce Virtus!
+
+## Sobre o projeto
+Aplicação Desenvolvida em Flutter/Dart com o intuito de ser um e-commerce para celular.
+
 
 ## Alunos:
 
