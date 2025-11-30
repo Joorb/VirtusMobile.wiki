@@ -7,4 +7,4 @@
 <img width="495" height="815" alt="image" src="https://github.com/user-attachments/assets/eba609be-a0b7-4668-9c95-ed2b90e5dfec" />
 <img width="424" height="684" alt="image" src="https://github.com/user-attachments/assets/767e2c35-3772-4abf-a362-6b5a3af61a82" />
 
-## Depois da estruturação da pagina só se repete oq existe nas outras telas, alguns cards de produtos usando o método exibirprod e depois o footer que não possui lógica, serve apenas para design
+## Depois da estruturação da pagina só se repete o que existe nas outras telas, alguns cards de produtos usando o método exibirprod e depois o footer que não possui lógica, serve apenas para design
