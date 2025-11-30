@@ -1,7 +1,6 @@
 # Bem vindo(a) a wiki do e-commerce mobile Virtus!
 
 ## Alunos:
-
 Eduardo Kenji Oka Choji
 
 Isabella Alves Ferreira
