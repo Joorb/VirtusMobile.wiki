@@ -6,7 +6,7 @@ No começo do código eu crio algumas listas pra depois eu conseguir exibi-las n
 Depois carregamos o .json
 <img width="602" height="144" alt="image" src="https://github.com/user-attachments/assets/6bd097c2-9643-4c55-aca5-25c2b2fe0e9e" />
 
-Nessa parte o programa espera o .json carregar e cria algumas listas na home page
+Nessa parte o programa espera o .json carregar e cria algumas variaveis que vão conter a informação das listas
 <img width="412" height="559" alt="image" src="https://github.com/user-attachments/assets/29c6da20-c16f-4fef-9090-80ff451feb13" />
 
 Então a HomePage recebe as listas de produtos
